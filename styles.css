@@ -15,6 +15,9 @@
   --bg-elevated: #172e45;
   --bg-hover: #203d57;
   --bg-input: #091827;
+  --bg-header: #091827;
+  --bg-sidebar: #071421;
+  --bg-panel-header: #172e45;
 
   /* RJ Frene Primary Colors (Shared across RJ Frene Enterprise controls) */
   --ce-blue: var(--lm-primary);
@@ -54,12 +57,12 @@
   /* Typography & Neutrals */
   --text-pure: #ffffff;
   --text-primary: #f5f5f5;
-  --text-secondary: #a3a3a3;
-  --text-muted: #737373;
+  --text-secondary: #a8b8c8;
+  --text-muted: #91a4b8;
 
   /* Borders & Dividers */
   --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-card: rgba(55, 55, 55, 0.55);
+  --border-card: rgba(168, 184, 200, 0.16);
   --border-focus: var(--ce-blue);
   --border-green: rgba(var(--lm-primary-rgb), 0.4);
   --border-red: rgba(227, 41, 52, 0.4);
@@ -790,7 +793,7 @@ body::after {
   height: 100vh;
   height: 100dvh;
   padding: 0;
-  background: linear-gradient(180deg, #121212 0%, #0c0c0c 100%);
+  background: var(--bg-sidebar);
   border-right: 1px solid var(--border-card);
   z-index: 20;
   box-shadow: 4px 0 24px rgba(0, 0, 0, 0.4);
@@ -1023,7 +1026,7 @@ body::after {
   gap: 10px;
   width: 100%;
   padding: 8px 12px;
-  background: rgba(19, 19, 19, 0.75);
+  background: var(--bg-card);
   border: 1px solid rgba(55, 55, 55, 0.6);
   border-radius: 9px;
   cursor: pointer;
@@ -1136,7 +1139,7 @@ body::after {
   right: 0;
   max-height: 220px;
   overflow-y: auto;
-  background: rgba(19, 19, 19, 0.98);
+  background: var(--bg-elevated);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
   border: 1px solid rgba(var(--lm-primary-rgb), 0.4);
@@ -1198,10 +1201,10 @@ body::after {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  background: rgba(19, 19, 19, 0.88);
+  background: var(--bg-header);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid var(--border-card);
+  border-bottom: 1px solid rgba(var(--lm-primary-rgb), 0.2);
   position: sticky;
   top: 0;
   z-index: 15;
@@ -1451,7 +1454,7 @@ body::after {
 
 /* Header Command Banner */
 .dashboard-header-banner {
-  background: linear-gradient(135deg, rgba(27, 27, 27, 0.85) 0%, rgba(17, 17, 17, 0.95) 100%);
+  background: var(--bg-panel-header);
   border: 1px solid var(--border-card);
   border-radius: 14px;
   padding: 20px 24px;
@@ -2015,6 +2018,14 @@ body::after {
   min-width: 0;
   display: flex;
   flex-direction: column;
+}
+
+.dashboard-panel-head,
+.section-head,
+.modal-head {
+  background: var(--bg-panel-header);
+  border-radius: 8px;
+  padding: 12px 14px;
 }
 
 .dashboard-panel-head {
@@ -4959,7 +4970,7 @@ dialog.credit-history-dialog {
 .table-header {
   min-height: 42px;
   color: var(--text-muted);
-  background: #0f0f0f;
+  background: var(--bg-panel-header);
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.8px;
