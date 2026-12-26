@@ -1,10 +1,10 @@
-const ACTIVE_BRANCH_KEY = 'lmm-pos-active-branch';
-const ACTIVE_VIEW_KEY = 'lmm-pos-active-view';
+const ACTIVE_BRANCH_KEY = 'rjf-pos-active-branch';
+const ACTIVE_VIEW_KEY = 'rjf-pos-active-view';
 let activeBranchId = localStorage.getItem(ACTIVE_BRANCH_KEY) || 'MAIN';
-const ADMIN_SESSION_KEY = 'lmm-pos-admin-session';
-const INITIAL_ADMIN_KEY = 'lmm-pos-initial-admin';
-const INITIAL_ADMIN_REGISTERED_KEY = 'lmm-pos-initial-admin-registered';
-const supabaseConfig = window.LMM_POS_SUPABASE || {};
+const ADMIN_SESSION_KEY = 'rjf-pos-admin-session';
+const INITIAL_ADMIN_KEY = 'rjf-pos-initial-admin';
+const INITIAL_ADMIN_REGISTERED_KEY = 'rjf-pos-initial-admin-registered';
+const supabaseConfig = window.RJF_POS_SUPABASE || {};
 const supabaseClient = supabaseConfig.url && supabaseConfig.publishableKey
   ? window.supabase?.createClient?.(supabaseConfig.url, supabaseConfig.publishableKey)
   : null;
@@ -528,7 +528,7 @@ function getReportDocumentHtml_(htmlContent, title = 'Report', isExport = false)
       font-size: 9.5px;
       font-weight: 800;
       letter-spacing: 0.8px;
-      color: #c90012;
+      color: #8c650e;
       text-transform: uppercase;
       display: block;
       margin-bottom: 2px;
@@ -684,7 +684,7 @@ function getReportDocumentHtml_(htmlContent, title = 'Report', isExport = false)
     .tx-payment-tag.is-credit { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
     .tx-head-right { text-align: right; }
     .tx-total-label { font-size: 8.5px; color: #64748b; text-transform: uppercase; display: block; line-height: 1; }
-    .tx-total-amount { font-size: 13px; font-weight: 800; color: #c90012; line-height: 1.1; }
+    .tx-total-amount { font-size: 13px; font-weight: 800; color: #8c650e; line-height: 1.1; }
     .report-tx-items-wrap { padding: 3px 12px; }
     .report-items-table { width: 100%; border-collapse: collapse; font-size: 10.5px; }
     .report-items-table th {
@@ -838,7 +838,7 @@ function getReportDocumentHtml_(htmlContent, title = 'Report', isExport = false)
       font-size: 12.5px;
     }
     .grand-total-val {
-      color: #c90012;
+      color: #8c650e;
       font-size: 15px;
       font-weight: 800;
       white-space: nowrap;
@@ -872,12 +872,12 @@ function openReportInNewPage_(htmlContent, title = 'Report') {
   const documentHtml = getReportDocumentHtml_(htmlContent, title);
 
   const reportId = window.crypto?.randomUUID?.() || `${Date.now()}-${Math.random().toString(36).slice(2)}`;
-  const reportStorageKey = `lmm-pos-report-${reportId}`;
+  const reportStorageKey = `rjf-pos-report-${reportId}`;
   const maxReportAge = 7 * 24 * 60 * 60 * 1000;
 
   try {
     Object.keys(localStorage)
-      .filter((key) => key.startsWith('lmm-pos-report-'))
+      .filter((key) => key.startsWith('rjf-pos-report-'))
       .forEach((key) => {
         try {
           const saved = JSON.parse(localStorage.getItem(key));
@@ -902,7 +902,7 @@ function renderReportPageFooter(pageNumber, totalPages, generatedTime, reportTyp
   return `
     <footer class="report-page-footer">
       <div class="page-footer-left">
-        <span>L&amp;M MARKETING OPERATIONS &bull; ${escapeHtml(reportType)} Audit Report &bull; Generated ${escapeHtml(generatedTime)}</span>
+        <span>RJ FRENE ENTERPRISE OPERATIONS &bull; ${escapeHtml(reportType)} Audit Report &bull; Generated ${escapeHtml(generatedTime)}</span>
       </div>
       <div class="page-footer-right">
         <strong class="page-number-indicator">Page ${pageNumber} of ${totalPages}</strong>
@@ -915,9 +915,9 @@ function renderReportRunningHeader(branchName, periodText, reportTitle = 'Branch
   return `
     <header class="report-running-header">
       <div class="running-header-brand">
-        <img src="assets/lmm-logo.png" class="report-badge-img" width="26" height="26" style="width:26px;height:26px;max-width:26px;max-height:26px;object-fit:contain;flex-shrink:0;" alt="L&M Marketing" />
+        <img src="assets/rjfm-logo.png" class="report-badge-img" width="26" height="26" style="width:26px;height:26px;max-width:26px;max-height:26px;object-fit:contain;flex-shrink:0;" alt="RJ Frene Enterprise" />
         <div>
-          <span class="running-brand-title">L&amp;M MARKETING &bull; ${escapeHtml(reportTitle)}</span>
+          <span class="running-brand-title">RJ FRENE ENTERPRISE &bull; ${escapeHtml(reportTitle)}</span>
           <span class="running-brand-sub">${escapeHtml(branchName)} &bull; ${escapeHtml(periodText)}</span>
         </div>
       </div>
@@ -1066,10 +1066,10 @@ function buildSalesPdfReport_() {
         <header class="report-header">
           <div class="report-brand-wrap">
             <div class="report-logo">
-              <img src="assets/lmm-logo.png" class="report-badge-img" width="42" height="42" style="width:42px;height:42px;max-width:42px;max-height:42px;object-fit:contain;flex-shrink:0;" alt="L&M Marketing" />
+              <img src="assets/rjfm-logo.png" class="report-badge-img" width="42" height="42" style="width:42px;height:42px;max-width:42px;max-height:42px;object-fit:contain;flex-shrink:0;" alt="RJ Frene Enterprise" />
             </div>
             <div>
-              <span class="report-eyebrow">L&amp;M MARKETING OPERATIONS</span>
+              <span class="report-eyebrow">RJ FRENE ENTERPRISE OPERATIONS</span>
               <h1 class="report-title">Branch Sales, Returns & Inventory Ledger</h1>
               <p class="report-subtitle">Official sales, refund, replacement, and returned-stock audit report</p>
             </div>
@@ -1375,7 +1375,7 @@ function buildSalesPdfReport_() {
           </div>
 
           <div class="report-disclaimer">
-            <p>L&amp;M MARKETING SYSTEM-GENERATED SALES AUDIT REPORT &bull; CONFIDENTIAL &bull; ALL RIGHTS RESERVED</p>
+            <p>RJ FRENE ENTERPRISE SYSTEM-GENERATED SALES AUDIT REPORT &bull; CONFIDENTIAL &bull; ALL RIGHTS RESERVED</p>
           </div>
         </div>
       `;
@@ -1575,9 +1575,9 @@ function generateInventoryReportPdf() {
       pageContentHtml += `
         <header class="report-header">
           <div class="report-brand-wrap">
-            <img src="assets/lmm-logo.png" class="report-badge-img" width="42" height="42" style="width:42px;height:42px;max-width:42px;max-height:42px;object-fit:contain;flex-shrink:0;" alt="L&M Marketing" />
+            <img src="assets/rjfm-logo.png" class="report-badge-img" width="42" height="42" style="width:42px;height:42px;max-width:42px;max-height:42px;object-fit:contain;flex-shrink:0;" alt="RJ Frene Enterprise" />
             <div>
-              <span class="report-eyebrow">L&amp;M MARKETING OPERATIONS</span>
+              <span class="report-eyebrow">RJ FRENE ENTERPRISE OPERATIONS</span>
               <h1 class="report-title">Branch Inventory Report</h1>
               <p class="report-subtitle">Stock movement and remaining inventory by product</p>
             </div>
@@ -1623,7 +1623,7 @@ function generateInventoryReportPdf() {
       pageContentHtml += `
         <footer class="report-document-footer">
           <div class="report-sign-block"><div class="sign-column"><div class="sign-line"></div><span class="sign-title">Prepared By (Cashier / Staff)</span><span class="sign-sub">Signature over printed name</span></div><div class="sign-column"><div class="sign-line"></div><span class="sign-title">Audited & Verified By</span><span class="sign-sub">Branch Manager / Operations</span></div></div>
-          <div class="report-disclaimer"><p>L&amp;M MARKETING SYSTEM-GENERATED INVENTORY REPORT &bull; CONFIDENTIAL &bull; ALL RIGHTS RESERVED</p></div>
+          <div class="report-disclaimer"><p>RJ FRENE ENTERPRISE SYSTEM-GENERATED INVENTORY REPORT &bull; CONFIDENTIAL &bull; ALL RIGHTS RESERVED</p></div>
         </footer>
       `;
     }
@@ -1724,7 +1724,7 @@ function askConfirmation({
    API CLIENT
    ========================================================================== */
 function requireSupabase_() {
-  if (!supabaseClient) throw new Error('Supabase configuration is unavailable. Refresh the page and try again.');
+  if (!supabaseClient) throw new Error('Supabase is not configured for RJ Frene Enterprise. Contact your administrator.');
   return supabaseClient;
 }
 
@@ -3754,7 +3754,7 @@ async function downloadOperationalBackup() {
     const url = URL.createObjectURL(new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' }));
     const link = document.createElement('a');
     link.href = url;
-    link.download = `lm-marketing-backup-${backup.createdAt.replace(/[:.]/g, '-')}.json`;
+    link.download = `rjf-enterprise-backup-${backup.createdAt.replace(/[:.]/g, '-')}.json`;
     link.click();
     URL.revokeObjectURL(url);
     showToast('Operational backup downloaded.', 'success');
@@ -3777,7 +3777,7 @@ async function restoreOperationalBackup(event) {
     return;
   }
   if (backup?.schemaVersion !== '1' || !backup?.tables) {
-    showToast('Choose a valid L&M Marketing POS backup file.', 'error');
+    showToast('Choose a valid RJ Frene Enterprise POS backup file.', 'error');
     return;
   }
   const confirmed = await askConfirmation({
@@ -4244,7 +4244,7 @@ function renderDashboard() {
                   <strong class="dashboard-feed-title" title="${escapeHtml(transfer.productName || 'Transfer')}">${escapeHtml(transfer.productName || 'Transfer')}</strong>
                   <span class="dashboard-feed-sub">${escapeHtml(transfer.sourceBranchName)} &rarr; ${escapeHtml(transfer.destinationBranchName)} &bull; ${transfer.qty} ${escapeHtml(transfer.unit || 'unit')}</span>
                 </div>
-                <span class="stock-pill stock-quantity" style="${transfer.status === 'In Transit' ? 'background:rgba(201,0,18,0.18);color:#e2e3e5;border-color:rgba(201,0,18,0.4);' : ''}">
+                <span class="stock-pill stock-quantity" style="${transfer.status === 'In Transit' ? 'background:rgba(242,189,54,0.18);color:#e2e3e5;border-color:rgba(242,189,54,0.4);' : ''}">
                   ${escapeHtml(transfer.status)}
                 </span>
               </div>
@@ -5322,9 +5322,9 @@ function generateQuarantinePdf() {
       pageContentHtml += `
         <header class="report-header">
           <div class="report-brand-wrap">
-            <img src="assets/lmm-logo.png" class="report-badge-img" width="42" height="42" style="width:42px;height:42px;max-width:42px;max-height:42px;object-fit:contain;flex-shrink:0;" alt="L&M Marketing" />
+            <img src="assets/rjfm-logo.png" class="report-badge-img" width="42" height="42" style="width:42px;height:42px;max-width:42px;max-height:42px;object-fit:contain;flex-shrink:0;" alt="RJ Frene Enterprise" />
             <div>
-              <span class="report-eyebrow">L&amp;M MARKETING OPERATIONS</span>
+              <span class="report-eyebrow">RJ FRENE ENTERPRISE OPERATIONS</span>
               <h1 class="report-title">Branch Quarantine Report</h1>
               <p class="report-subtitle">Quality inspection, restock, supplier return, and scrap disposition audit</p>
             </div>
@@ -5409,7 +5409,7 @@ function generateQuarantinePdf() {
             <div class="sign-column"><div class="sign-line"></div><span class="sign-title">Prepared By (Inspector / Staff)</span><span class="sign-sub">Signature over printed name</span></div>
             <div class="sign-column"><div class="sign-line"></div><span class="sign-title">Audited &amp; Verified By</span><span class="sign-sub">Branch Manager / Operations</span></div>
           </div>
-          <div class="report-disclaimer"><p>L&amp;M MARKETING SYSTEM-GENERATED QUARANTINE REPORT &bull; CONFIDENTIAL &bull; ALL RIGHTS RESERVED</p></div>
+          <div class="report-disclaimer"><p>RJ FRENE ENTERPRISE SYSTEM-GENERATED QUARANTINE REPORT &bull; CONFIDENTIAL &bull; ALL RIGHTS RESERVED</p></div>
         </footer>
       `;
     }
@@ -8272,8 +8272,8 @@ if (settingsBtn) {
 }
 
 // Sidebar & Responsive Navigation
-const SIDEBAR_COLLAPSED_KEY = 'lmm-pos-sidebar-collapsed';
-const SIDEBAR_OPEN_KEY = 'lmm-pos-sidebar-open';
+const SIDEBAR_COLLAPSED_KEY = 'rjf-pos-sidebar-collapsed';
+const SIDEBAR_OPEN_KEY = 'rjf-pos-sidebar-open';
 const appShell = $('.app-shell');
 const menuToggle = $('#menuToggle');
 const sidebar = $('#sidebar');

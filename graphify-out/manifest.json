@@ -18,9 +18,9 @@
     "semantic_hash": "85060dd50c382cc8aa0c77b96f7f5760"
   },
   "app.js": {
-    "mtime": 1797838298.599794,
-    "seen": 1797838302.1483264,
-    "ast_hash": "ad46ffaf64793067648efe06efbc9c91",
+    "mtime": 1798253471.2659345,
+    "seen": 1798253474.9813154,
+    "ast_hash": "78330276487f8dc0180ef6f60d2f00d2",
     "semantic_hash": ""
   },
   "deno.json": {
@@ -36,15 +36,15 @@
     "semantic_hash": ""
   },
   "service-worker.js": {
-    "mtime": 1797838161.8442822,
-    "seen": 1797838252.6965628,
-    "ast_hash": "35537275a50269ca897349a58f264e91",
+    "mtime": 1798253418.6379447,
+    "seen": 1798253444.428961,
+    "ast_hash": "6f902d452df4bee1135105d8800d31d1",
     "semantic_hash": ""
   },
   "supabase-config.js": {
-    "mtime": 1797837894.7897265,
-    "seen": 1797838019.8637223,
-    "ast_hash": "8772f71ae7b6dce89e0fbf7b78234a3f",
+    "mtime": 1798253330.8664918,
+    "seen": 1798253361.9131403,
+    "ast_hash": "2eb611791572571a43daad2da31d5359",
     "semantic_hash": ""
   },
   "supabase/functions/manage-account/index.ts": {
@@ -270,9 +270,9 @@
     "semantic_hash": "21ceb6533048be51308e69e7b74a35cf"
   },
   "README.md": {
-    "mtime": 1797838161.8457632,
-    "seen": 1797838252.6995637,
-    "ast_hash": "b550416615fe4658ebb49dd3449b6ca4",
+    "mtime": 1798253330.8695264,
+    "seen": 1798253361.9161553,
+    "ast_hash": "64d8d24841b936b8f2ed4ec3e2391401",
     "semantic_hash": ""
   },
   "TASKS.md": {
@@ -282,9 +282,9 @@
     "semantic_hash": ""
   },
   "docs/OPERATIONS.md": {
-    "mtime": 1797838161.8467746,
-    "seen": 1797838252.6995637,
-    "ast_hash": "014a6d77a62e7114125db7956c3a2e38",
+    "mtime": 1798253330.8779373,
+    "seen": 1798253361.9161553,
+    "ast_hash": "f1afcf83d9e9c7b94eac6fedfd074f9f",
     "semantic_hash": ""
   },
   ".codex/skills/graphify/SKILL.md": {
@@ -342,21 +342,21 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1797838161.828328,
-    "seen": 1797838252.6995637,
-    "ast_hash": "9d0e85d5b45fc471628ae47a1b1297f5",
+    "mtime": 1798253471.2402825,
+    "seen": 1798253474.9853137,
+    "ast_hash": "061d2b88490da91d97a70189fcaab467",
     "semantic_hash": ""
   },
   "report.html": {
-    "mtime": 1797838161.812328,
-    "seen": 1797838252.6995637,
-    "ast_hash": "0f7577879a55a38660f0cdda44f29465",
+    "mtime": 1798253418.6514652,
+    "seen": 1798253444.4334145,
+    "ast_hash": "ee7f3ae37140d769d45cc35089b1e683",
     "semantic_hash": ""
   },
   "favicon.svg": {
-    "mtime": 1797837154.0870671,
-    "seen": 1797837190.3785226,
-    "ast_hash": "1c95b5da0b63496422326d285e8e933f",
+    "mtime": 1798253330.9429228,
+    "seen": 1798253361.9161553,
+    "ast_hash": "7b4008635a9fee26afbb2c231e7ec0dc",
     "semantic_hash": ""
   },
   "docs/superpowers/specs/2026-09-29-daily-spot-cash-design.md": {
@@ -407,10 +407,10 @@
     "ast_hash": "382fca9e7d1f922c7608f5f03afe70e1",
     "semantic_hash": ""
   },
-  "assets/lmm-logo.png": {
-    "mtime": 1797836890.6442883,
-    "seen": 1797837190.3785226,
-    "ast_hash": "03cdf76a7178c23ec1f74a04f709a6b9",
+  "assets/rjfm-logo.png": {
+    "mtime": 1798252297.6795177,
+    "seen": 1798253361.9161553,
+    "ast_hash": "0fb7d258bcb18a4c7c3ab55765bfb1b2",
     "semantic_hash": ""
   }
 }

@@ -1,14 +1,16 @@
-const CACHE_NAME = 'lmm-pos-shell-v2';
+const CACHE_NAME = 'rjf-pos-shell-v3';
 const APP_SHELL = [
   './',
   './index.html',
   './report.html',
   './styles.css',
+  './kpi-order.css',
+  './sales-return-components.css',
   './app.js',
   './supabase-config.js',
   './favicon.svg',
   './favicon.ico',
-  './assets/lmm-logo.png',
+  './assets/rjfm-logo.png',
   './manifest.webmanifest'
 ];
 

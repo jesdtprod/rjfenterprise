@@ -1,12 +1,12 @@
 {
-  "name": "L&M Marketing Operations POS",
-  "short_name": "L&M POS",
-  "description": "Branch sales and inventory operations for L&M Marketing.",
+  "name": "RJ Frene Enterprise Operations POS",
+  "short_name": "RJ Frene POS",
+  "description": "Branch sales and inventory operations for RJ Frene Enterprise.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b0b0b",
-  "theme_color": "#0b0b0b",
+  "background_color": "#061321",
+  "theme_color": "#061321",
   "icons": [
     {
       "src": "favicon.svg",
@@ -15,8 +15,8 @@
       "purpose": "any maskable"
     },
     {
-      "src": "assets/lmm-logo.png",
-      "sizes": "1024x1024",
+      "src": "assets/rjfm-logo.png",
+      "sizes": "1254x1254",
       "type": "image/png",
       "purpose": "any maskable"
     }

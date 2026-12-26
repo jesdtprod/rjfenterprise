@@ -1,10 +1,10 @@
-# L&M Marketing POS
+# RJ Frene Enterprise POS
 
-## L&M Supabase connection
+## RJ Frene Supabase connection
 
-The frontend uses `supabase-config.js` with project URL `https://kkyuwwsrkknywacbenfz.supabase.co`. Set `publishableKey` to this project's publishable or legacy anon key. Never use a secret or service-role key in the frontend. The L&M public key is configured; the copied source-project key has been removed.
+The frontend uses `supabase-config.js` with project URL `https://wraewipyyysesumxuskn.supabase.co`. Set `publishableKey` to this project's publishable or legacy anon key. Never use a secret or service-role key in the frontend. The copied project's public key has been removed.
 
-All 40 migrations are applied in L&M and `manage-account` is deployed. Verified on 2026-12-21: all 27 business tables are empty, no auth users exist, RLS is enabled on every business table, and `needs_initial_admin()` returns true. Open the app to create the first L&M administrator.
+The RJ Frene logo is `assets/rjfm-logo.png`; shared controls use its gold, navy and silver palette. Follow `docs/OPERATIONS.md` to apply the migrations and deploy `manage-account` before creating the first administrator. Database readiness for this project has not yet been verified.
 
 ## Legacy Apps Script setup
 
