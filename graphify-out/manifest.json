@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "supabase-config.js": {
-    "mtime": 1798253330.8664918,
-    "seen": 1798253361.9131403,
-    "ast_hash": "2eb611791572571a43daad2da31d5359",
+    "mtime": 1798253687.5106506,
+    "seen": 1798253845.621055,
+    "ast_hash": "22d49a185de8a3371807a4c3af7dca4f",
     "semantic_hash": ""
   },
   "supabase/functions/manage-account/index.ts": {
@@ -270,9 +270,9 @@
     "semantic_hash": "21ceb6533048be51308e69e7b74a35cf"
   },
   "README.md": {
-    "mtime": 1798253330.8695264,
-    "seen": 1798253361.9161553,
-    "ast_hash": "64d8d24841b936b8f2ed4ec3e2391401",
+    "mtime": 1798253838.6181936,
+    "seen": 1798253845.6230533,
+    "ast_hash": "3c4601bfda4e312eb507874cbd5fcd22",
     "semantic_hash": ""
   },
   "TASKS.md": {
@@ -282,9 +282,9 @@
     "semantic_hash": ""
   },
   "docs/OPERATIONS.md": {
-    "mtime": 1798253330.8779373,
-    "seen": 1798253361.9161553,
-    "ast_hash": "f1afcf83d9e9c7b94eac6fedfd074f9f",
+    "mtime": 1798253838.6408784,
+    "seen": 1798253845.6240387,
+    "ast_hash": "8a076a20bbd567cb7c65c876db6431b3",
     "semantic_hash": ""
   },
   ".codex/skills/graphify/SKILL.md": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1798253471.2402825,
-    "seen": 1798253474.9853137,
-    "ast_hash": "061d2b88490da91d97a70189fcaab467",
+    "mtime": 1798253838.6448374,
+    "seen": 1798253845.6240387,
+    "ast_hash": "11f83aadb197f22344cf1285fbdcf4bc",
     "semantic_hash": ""
   },
   "report.html": {

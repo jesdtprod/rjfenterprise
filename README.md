@@ -2,9 +2,9 @@
 
 ## RJ Frene Supabase connection
 
-The frontend uses `supabase-config.js` with project URL `https://wraewipyyysesumxuskn.supabase.co`. Set `publishableKey` to this project's publishable or legacy anon key. Never use a secret or service-role key in the frontend. The copied project's public key has been removed.
+The frontend uses `supabase-config.js` with project URL `https://wraewipyyysesumxuskn.supabase.co`. Set `publishableKey` to this project's publishable or legacy anon key. Never use a secret or service-role key in the frontend. The RJ Frene public key is configured.
 
-The RJ Frene logo is `assets/rjfm-logo.png`; shared controls use its gold, navy and silver palette. Follow `docs/OPERATIONS.md` to apply the migrations and deploy `manage-account` before creating the first administrator. Database readiness for this project has not yet been verified.
+The RJ Frene logo is `assets/rjfm-logo.png`; shared controls use its gold, navy and silver palette. Follow `docs/OPERATIONS.md` to apply the migrations and deploy `manage-account` before creating the first administrator. Verified on 2026-12-26: all 41 migrations are applied, `manage-account` is deployed, and all 27 business tables are empty with RLS and runtime-role grants verified. The first-administrator flow passed a rollback-only check. Open the app to create your administrator and main branch.
 
 ## Legacy Apps Script setup
 
